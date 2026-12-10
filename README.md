@@ -2,7 +2,7 @@
 
 **Synthetic data only.** This independent technical demonstration does not provide official Bicol statistics, empirical findings, or evidence for policy decisions.
 
-Original BSDA software is [MIT licensed](LICENSE). [Synthetic data distribution terms](docs/DATA_TERMS.md) and [third-party notices](docs/THIRD_PARTY.md) are separate.
+Original BSDA software is [MIT licensed](LICENSE). Original synthetic datasets, documentation, branding and wordmark are **all rights reserved**; the owner authorizes public inclusion and application downloads, not general redistribution. See the [distribution terms](docs/DATA_TERMS.md) and [third-party notices](docs/THIRD_PARTY.md).
 
 ## Local usage
 

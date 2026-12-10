@@ -11,7 +11,7 @@
     "FORECAST_SCENARIO_SPEC.md": "d6022c2814acec7b6e5d58f92c18ad526f03a96aee3a1f4298bf83b7a8fc76ec",
     "GENERATION_METHODOLOGY.md": "07c482ff0adbb50861a368ef8c7bc5423bfbe727c1138402502e2d135d58d20d",
     "LICENSE": "c153021509dd998bef8c659dee5ce880a13c724f53cba8d5e80e496ac2775ede",
-    "README.md": "226ebca2855c6c322b41ea4d6aa25467e7ca11b2586b7335fd02fec2cd821e2e",
+    "README.md": "41157ae3c06f3e8cde33a7bb106b1de8ed78c5c86a9d6393be4714a1ef852e68",
     "bsda/__init__.py": "43187d958e882dcd4490fd3eb66433e23d73781ded027f0706d9063e7ce6a69e",
     "bsda/analytical_provider.py": "53e4ef1b7119807835e7081963423937424b5a81ab2a7097d0f891ad25d5b548",
     "bsda/analytics/__init__.py": "2d7d15fd400e22f8fbef50b605cbcdec3d93f2af2541f57ff35bad1728223a32",
@@ -64,7 +64,7 @@
     "bsda/ui/pages/poverty_income.py": "f7e39e46b0ed8a25029f9fd07d5da6c936a96d01fd03041a8b67984312e120a6",
     "bsda/ui/pages/scenario.py": "dcafe78428d650e9ef0ebb6addb4abff0af1215e81cba26e326cf8115ee1ba75",
     "bsda/ui/pages/statistics.py": "4ded0f9ff72a0d662fde893b0bc58bfb410708ca0c381db0cae4d8b236e1a22e",
-    "bsda/ui/services/downloads.py": "dd274ddff4b121ace936230235e6c1e7797c88b960c9893ea10159a47198611d",
+    "bsda/ui/services/downloads.py": "4c023ebb46fe336333e81e00e69b345946201547ec5d5ca5df678251afa819c3",
     "bsda/ui/services/geographic.py": "3fc408331b8773b6b19698dbb755388ec72afcb3eea105f3fe30c37ed16735cd",
     "bsda/ui/services/lab.py": "8a32728f03fac1f17f456c3c2f8d4d0483bec0566917dd5ef166872d49e79406",
     "bsda/ui/services/overview.py": "2fa5bee6950d23c9970ff57636a278b52d4b2d5618b89bc8c59940f74c4d6f52",
@@ -102,8 +102,8 @@
     "data/storage/baseline/4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0/v1/poverty_synthetic.parquet": "aba032f524556e962214578eda7a188ffc4b06385c916fa1890deaa5197e8e15",
     "data/storage/baseline/4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0/v1/socioeconomic_indicators_synthetic.parquet": "df94984c89a9b09d45d458725257e7396178b665c93cb51613346ffe1a29d0fe",
     "data/storage/baseline/4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0/v1/storage_manifest.json": "4e929d2035166b477ff45dd0534560b31198d0828eedee2b62d876dead0650fe",
-    "docs/DATA_TERMS.md": "55c27efeb792304665356afd9e57d16d5a09c1453489a35321838d25bc96b595",
-    "docs/DEPLOYMENT.md": "11e19b218d454311cc0a632dcdc7f82279c0d391dc673a590a4227fdb04438d4",
+    "docs/DATA_TERMS.md": "09c395ef5bfbf92d1a26c2622d58d44b2e173084016e5ca62ed685befe1600d6",
+    "docs/DEPLOYMENT.md": "ec4741f3153192e1e532a6e0c00e92a2f3b2888f35ea6895da72285f2b6ba286",
     "docs/GATE_K1.md": "f3fc36dfac57f648cfdae4f2d33cea9f7aec3903121345f8e4800b69bc0a1452",
     "docs/METHODOLOGY.md": "9bb96b38cbf142055436f8a893c3a6baef2aff8fac29bf333e85bfa99712f0d2",
     "docs/THIRD_PARTY.md": "fe07874f332282961f7e8c491a606b30ac5b2f1c07784757c19df9b5cf4c75e7",
@@ -122,6 +122,6 @@
     "streamlit_app.py": "e016e2253033ea0066d27511a57850dd0370258de5dbc984287f57ada1d2b209"
   },
   "source_manifest_sha256": "ff9084859d063f55c27e4cd5f4ddaa23720a1f72e6f4e30ce64b0c7fb0055235",
-  "status": "private CI verification only",
-  "version": "v1.0.0-k2-staging"
+  "status": "public distribution authorized",
+  "version": "v1.0.0"
 }

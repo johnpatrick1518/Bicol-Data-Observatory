@@ -12,6 +12,9 @@ from plotly.offline import get_plotlyjs
 from ...schema import NOTICE
 
 PLOTLY_NOTICE = Path(__file__).resolve().parents[1] / "assets" / "PLOTLY_JS_LICENSE.txt"
+DATA_RIGHTS = ("Original BSDA synthetic data: copyright (c) 2026 John Patrick D. Panoy; all rights reserved. "
+               "Download availability does not grant a general right to redistribute. "
+               "Boundary geometry and third-party software retain their separate licenses.")
 
 
 def filename(stem, extension):
@@ -33,6 +36,7 @@ def csv_bytes(rows, fields, metadata):
     meta = {f"bsda_{k}": json.dumps(v, ensure_ascii=False, allow_nan=False) if isinstance(v, (dict, list, tuple))
             else v for k, v in metadata.items()}
     meta["bsda_notice"] = NOTICE
+    meta["bsda_data_rights"] = DATA_RIGHTS
     stream = io.StringIO(newline="")
     writer = csv.writer(stream)
     writer.writerow((*fields, *meta))
@@ -42,7 +46,7 @@ def csv_bytes(rows, fields, metadata):
 
 
 def json_bytes(rows, metadata):
-    return json.dumps({"notice": NOTICE, "metadata": metadata, "records": rows},
+    return json.dumps({"notice": NOTICE, "data_rights": DATA_RIGHTS, "metadata": metadata, "records": rows},
                       ensure_ascii=False, allow_nan=False, indent=2).encode("utf-8")
 
 
@@ -59,6 +63,6 @@ def chart_html(fig, title, metadata):
             'img-src data: blob:; connect-src \'none\'">'
             f'<title>{escape(title)}</title><style>body{{font-family:system-ui;margin:1rem}}'
             f'pre{{white-space:pre-wrap;overflow-wrap:anywhere}}</style><body><h1>{escape(title)}</h1>'
-            f'<p>{escape(NOTICE)}</p><script>{get_plotlyjs()}</script>{markup}'
+            f'<p>{escape(NOTICE)}</p><p>{escape(DATA_RIGHTS)}</p><script>{get_plotlyjs()}</script>{markup}'
             f'<details><summary>Units and provenance</summary><pre>{details}</pre></details>'
             f'<details><summary>Plotly.js license</summary><pre>{plotly_notice}</pre></details></body></html>').encode("utf-8")
