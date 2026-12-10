@@ -2,7 +2,7 @@
   "sha256": {
     ".gitattributes": "f3e8e86624902197369b4e8a37e3384a66d04297b34a0baec2af7b6d03d087d9",
     ".github/ci/browser-requirements.txt": "e25051a8a5f8f41b1d11d450af6991221136b0d6d5c8933d1d7c1f5c2c192002",
-    ".github/ci/browser.py": "a319c52f50d472ed32ec227ec76afa4dfe2dda0db207b307c1d29cb131edd27f",
+    ".github/ci/browser.py": "6c8ea0315ab9acff4e487848e7e755bd4b5a1d966e1f0331f26af4e0d2bcd6c1",
     ".github/ci/verify.py": "f9b18483408a2c2c0c64302137748a061922c684600424cc2e7f7d1f117209e6",
     ".github/workflows/linux-ci.yml": "4128cd65502566e61eb08d9fc63dc648df02ef6f46d4b1f10f200438a9dac079",
     ".gitignore": "9dc48be4e1520de7a9891db5f307493c5ce6a0928cd651a3dcb088eef9b7f5e4",

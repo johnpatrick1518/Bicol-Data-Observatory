@@ -34,15 +34,14 @@ def verify_route(page, slug, title, theme):
     page.goto(f"{URL}/{slug}")
     expect(page.get_by_role("heading", name=title, exact=True)).to_be_visible()
     expect(page.get_by_text("SYNTHETIC DATA ONLY", exact=True)).to_be_visible()
+    color = "rgb(250, 250, 250)" if theme == "light" else "rgb(9, 9, 11)"
+    if page.locator("[data-testid=stApp]").evaluate("(el)=>getComputedStyle(el).backgroundColor") != color:
+        page.locator("[data-testid=stMainMenu] button").click()
+        page.get_by_text(theme.capitalize(), exact=True).click()
+        page.get_by_role("heading", name=title, exact=True).click()
+    canvas(page, color)
     if theme == "light":
-        if page.locator("[data-testid=stApp]").evaluate("(el)=>getComputedStyle(el).backgroundColor") != "rgb(250, 250, 250)":
-            page.locator("[data-testid=stMainMenu] button").click()
-            page.get_by_text("Light", exact=True).click()
-            page.get_by_role("heading", name=title, exact=True).click()
-        canvas(page, "rgb(250, 250, 250)")
         page.get_by_role("button", name="Sync chart theme").click()
-    else:
-        canvas(page, "rgb(9, 9, 11)")
     if slug == "":
         ink = "#141417" if theme == "light" else "#F5F5F5"
         page.wait_for_function("ink => document.querySelector('.js-plotly-plot')?.layout?.font.color === ink", arg=ink)
@@ -78,7 +77,7 @@ def verify_route(page, slug, title, theme):
 with sync_playwright() as pw:
     browser = pw.chromium.launch()
     for theme in ("dark", "light"):
-        context = browser.new_context(viewport={"width": 1440, "height": 1050})
+        context = browser.new_context(viewport={"width": 1440, "height": 1050}, color_scheme=theme)
         context.route("**/*", lambda route: route.continue_() if urlsplit(route.request.url).hostname == "127.0.0.1" else route.abort())
         page = context.new_page()
         page.set_default_timeout(20_000)
