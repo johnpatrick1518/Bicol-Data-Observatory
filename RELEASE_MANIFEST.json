@@ -66,7 +66,7 @@
     "bsda/ui/pages/statistics.py": "4ded0f9ff72a0d662fde893b0bc58bfb410708ca0c381db0cae4d8b236e1a22e",
     "bsda/ui/services/downloads.py": "dd274ddff4b121ace936230235e6c1e7797c88b960c9893ea10159a47198611d",
     "bsda/ui/services/geographic.py": "3fc408331b8773b6b19698dbb755388ec72afcb3eea105f3fe30c37ed16735cd",
-    "bsda/ui/services/lab.py": "cb095226aae30e7632324e7694d8bee9f9063fd0c84d16a6a34d788b3dd9f998",
+    "bsda/ui/services/lab.py": "8a32728f03fac1f17f456c3c2f8d4d0483bec0566917dd5ef166872d49e79406",
     "bsda/ui/services/overview.py": "2fa5bee6950d23c9970ff57636a278b52d4b2d5618b89bc8c59940f74c4d6f52",
     "bsda/ui/services/provinces.py": "ab8ff1e9b7006ccc080e0e890eec348facd3cf54e15ff37e6c9acba82c9808d8",
     "bsda/ui/services/routes.py": "3d251aab4ff7c22635e4ffd72b3f06b212c51559f2ae35e6937ada14f3c2aa8a",

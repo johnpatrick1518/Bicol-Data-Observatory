@@ -1,6 +1,7 @@
 """Thin adapters for the approved Gate E/F engines and evidence."""
 
 from dataclasses import asdict
+from math import isclose
 import json
 from pathlib import Path
 
@@ -66,8 +67,17 @@ def forecast_diagnostics(key, geo, lead):
             measured = asdict(score(points, split=split, lead=lead))
             approved = next(r for r in detail[f"{split}_scores"] if r["lead"] == lead
                             and all(r[k] == v for k, v in finalist.items()))
-            if any(approved[k] != value for k, value in measured.items()):
-                raise ValueError("Forecast diagnostics do not reproduce approved metrics")
+            for metric, value in measured.items():
+                reference = approved[metric]
+                # Linear algebra backends may round the same calculation differently.
+                # Only the diagnostic comparison is tolerant; counts and selections stay exact.
+                if metric in {"mae", "rmse"} and value is not None and reference is not None:
+                    matches = isclose(value, reference, rel_tol=1e-10, abs_tol=1e-12)
+                else:
+                    matches = value == reference
+                if not matches:
+                    raise ValueError(f"Forecast diagnostics mismatch: {geo}, {lead}, {split}, "
+                                     f"{finalist['model']}, {metric} ({value!r} vs {reference!r})")
             rows.extend(asdict(r) for r in points)
     return evidence, observed, rows
 
