@@ -1,0 +1,59 @@
+{
+  "status": "acquired_and_verified",
+  "scope": "geographic boundary geometry only; not socioeconomic data",
+  "publisher": "geoBoundaries, William & Mary geoLab",
+  "collection": "gbOpen",
+  "country": "PHL",
+  "administrative_level": "ADM2",
+  "boundary_id": "PHL-ADM2-2640588",
+  "boundary_vintage": 2020,
+  "upstream_sources": [
+    "National Mapping and Resource Information Authority (NAMRIA)",
+    "Philippine Statistics Authority (PSA)",
+    "OCHA Philippines"
+  ],
+  "license": "Creative Commons Attribution 3.0 IGO",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/igo/",
+  "upstream_reference": "https://data.humdata.org/dataset/philippines-administrative-levels-0-to-3",
+  "upstream_catalog": "https://data.humdata.org/dataset/cod-ab-phl",
+  "current_api_url": "https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM2/",
+  "current_snapshot": {
+    "id": "1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc",
+    "build_date": "2026-11-02",
+    "metadata_reported_feature_count": 87,
+    "full_resolution_url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PHL/ADM2/geoBoundaries-PHL-ADM2.geojson",
+    "http_head_content_length_bytes": 502269967
+  },
+  "pinned_candidate": {
+    "commit": "41af8f1e141eb6826ab9877e306df6f848b9ff0b",
+    "build_date": "2023-07-05",
+    "metadata_reported_feature_count": 87,
+    "metadata_url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/41af8f1e141eb6826ab9877e306df6f848b9ff0b/releaseData/gbOpen/PHL/ADM2/geoBoundaries-PHL-ADM2-metaData.json",
+    "lfs_pointer_url": "https://raw.githubusercontent.com/wmgeolab/geoBoundaries/41af8f1e141eb6826ab9877e306df6f848b9ff0b/releaseData/gbOpen/PHL/ADM2/geoBoundaries-PHL-ADM2.geojson",
+    "full_resolution_url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/41af8f1e141eb6826ab9877e306df6f848b9ff0b/releaseData/gbOpen/PHL/ADM2/geoBoundaries-PHL-ADM2.geojson",
+    "http_head_content_length_bytes": 444406710,
+    "publisher_lfs_sha256_expected_not_verified_locally": "99ee15cfc487c2315de65b630afac1e83c25b3e249927772b3bdb019335b64c6"
+  },
+  "acquired_asset": {
+    "path_relative_to_boundary_directory": "raw/geoBoundaries-PHL-ADM2.geojson",
+    "bytes": 444406710,
+    "sha256": "99ee15cfc487c2315de65b630afac1e83c25b3e249927772b3bdb019335b64c6",
+    "sha256_matches_publisher_lfs_oid": true,
+    "resolution": "full",
+    "source_geometry_unchanged": true,
+    "actual_feature_count": 86,
+    "geometry_type_counts": {"Polygon": 24, "MultiPolygon": 62},
+    "coordinate_order": "longitude, latitude; no explicit crs member",
+    "publisher_feature_count_discrepancy": "Metadata reports 87; the complete, checksum-matching payload contains 86. All six required province features are present."
+  },
+  "verified_province_crosswalk": "PROVINCE_CROSSWALK.json",
+  "island_coverage": {
+    "status": "selected_major_islands_spot_checked",
+    "total_polygon_components_in_six_features": 401,
+    "catanduanes_main_island_component_one_based": 101,
+    "masbate_main_island_component_one_based": 45,
+    "ticao_island_component_one_based": 50,
+    "burias_island_component_one_based": 65,
+    "exhaustive_island_inventory_verified": false
+  }
+}

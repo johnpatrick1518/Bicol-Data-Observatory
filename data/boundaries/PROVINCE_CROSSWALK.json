@@ -1,0 +1,15 @@
+{
+  "boundary_id": "PHL-ADM2-2640588",
+  "source_sha256": "99ee15cfc487c2315de65b630afac1e83c25b3e249927772b3bdb019335b64c6",
+  "source_id_field": "properties.shapeID",
+  "match_method": "Unique exact shapeName in PHL ADM2; use pinned shapeID for joins. Neither the source IDs nor the internal BSDA IDs are claimed to be PSGC codes.",
+  "excluded_bsda_ids": ["BICOL"],
+  "provinces": [
+    {"geo_id": "ALB", "shapeName": "Albay", "shapeID": "2640588B82697045094820"},
+    {"geo_id": "CAN", "shapeName": "Camarines Norte", "shapeID": "2640588B74898440822212"},
+    {"geo_id": "CAS", "shapeName": "Camarines Sur", "shapeID": "2640588B57655195310467"},
+    {"geo_id": "CAT", "shapeName": "Catanduanes", "shapeID": "2640588B14186532473464"},
+    {"geo_id": "MAS", "shapeName": "Masbate", "shapeID": "2640588B67488359993346"},
+    {"geo_id": "SOR", "shapeName": "Sorsogon", "shapeID": "2640588B8238689001419"}
+  ]
+}

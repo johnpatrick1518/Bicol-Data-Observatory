@@ -1,0 +1,40 @@
+name: Linux release verification
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install and check pinned runtime
+        run: |
+          python -m venv "$RUNNER_TEMP/bsda-runtime"
+          echo "$RUNNER_TEMP/bsda-runtime/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/bsda-runtime/bin/python" -m pip install -r requirements.txt
+          "$RUNNER_TEMP/bsda-runtime/bin/python" -m pip check
+      - name: Install isolated CI browser
+        run: |
+          python -m venv "$RUNNER_TEMP/bsda-browser"
+          "$RUNNER_TEMP/bsda-browser/bin/python" -m pip install -r .github/ci/browser-requirements.txt
+          "$RUNNER_TEMP/bsda-browser/bin/python" -m playwright install --with-deps chromium
+      - name: Verify runtime, assets and browser
+        run: |
+          python .github/ci/verify.py
+          python -m streamlit run streamlit_app.py --server.address 127.0.0.1 --server.port 8501 > "$RUNNER_TEMP/bsda.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          curl --retry 20 --retry-all-errors --retry-delay 1 --max-time 5 -fsS http://127.0.0.1:8501/_stcore/health
+          "$RUNNER_TEMP/bsda-browser/bin/python" .github/ci/browser.py || { tail -60 "$RUNNER_TEMP/bsda.log"; exit 1; }
+          python .github/ci/verify.py

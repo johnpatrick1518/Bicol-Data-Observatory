@@ -1,0 +1,17 @@
+# National boundary source is local-only; do not publish it.
+/data/boundaries/raw/
+/data/boundaries/processed/
+/data/qa/
+/reports/gate-g/demos/
+/release/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+*.pfx
+*.wal

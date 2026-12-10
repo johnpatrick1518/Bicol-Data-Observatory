@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "years": [2015, 2025],
+  "provinces": {
+    "ALB": {"population": 1200000, "area": 2700, "population_growth": 1.1, "gdp_per_person": 85000, "gdp_growth": 4.8, "income": 230000, "poverty": 24, "unemployment": 7.0, "sectors": [25,25,50], "household_size": 4.3, "urban": 42, "participation": 64, "price_drift": 3.0, "income_growth": 5.0},
+    "CAN": {"population": 700000, "area": 2300, "population_growth": 0.9, "gdp_per_person": 92000, "gdp_growth": 4.1, "income": 245000, "poverty": 21, "unemployment": 6.1, "sectors": [28,32,40], "household_size": 4.1, "urban": 35, "participation": 62, "price_drift": 2.8, "income_growth": 4.8},
+    "CAS": {"population": 1800000, "area": 5200, "population_growth": 1.3, "gdp_per_person": 80000, "gdp_growth": 5.2, "income": 220000, "poverty": 26, "unemployment": 7.8, "sectors": [32,23,45], "household_size": 4.5, "urban": 38, "participation": 65, "price_drift": 3.2, "income_growth": 5.3},
+    "CAT": {"population": 320000, "area": 1600, "population_growth": 0.7, "gdp_per_person": 105000, "gdp_growth": 3.9, "income": 260000, "poverty": 18, "unemployment": 5.5, "sectors": [20,25,55], "household_size": 4.0, "urban": 30, "participation": 61, "price_drift": 2.6, "income_growth": 4.6},
+    "MAS": {"population": 950000, "area": 3900, "population_growth": 1.0, "gdp_per_person": 98000, "gdp_growth": 4.5, "income": 250000, "poverty": 20, "unemployment": 6.3, "sectors": [35,20,45], "household_size": 4.4, "urban": 33, "participation": 63, "price_drift": 3.1, "income_growth": 5.1},
+    "SOR": {"population": 800000, "area": 2100, "population_growth": 1.2, "gdp_per_person": 90000, "gdp_growth": 4.6, "income": 240000, "poverty": 23, "unemployment": 6.8, "sectors": [27,28,45], "household_size": 4.2, "urban": 40, "participation": 64, "price_drift": 2.9, "income_growth": 4.9}
+  }
+}

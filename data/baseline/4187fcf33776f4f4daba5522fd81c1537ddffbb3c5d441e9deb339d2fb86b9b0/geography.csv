@@ -1,0 +1,8 @@
+geo_id,geo_name,geo_level,parent_geo_id,land_area_km2,land_area_origin,geo_name_origin,boundary_source,data_origin,dataset_version,simulation_seed,scenario_id,generation_run_id
+ALB,Albay,province,BICOL,2700.0,synthetic,real_reference,,synthetic,1.0,42,baseline,4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0
+BICOL,Region V,region,,17800.0,synthetic,real_reference,,synthetic,1.0,42,baseline,4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0
+CAN,Camarines Norte,province,BICOL,2300.0,synthetic,real_reference,,synthetic,1.0,42,baseline,4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0
+CAS,Camarines Sur,province,BICOL,5200.0,synthetic,real_reference,,synthetic,1.0,42,baseline,4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0
+CAT,Catanduanes,province,BICOL,1600.0,synthetic,real_reference,,synthetic,1.0,42,baseline,4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0
+MAS,Masbate,province,BICOL,3900.0,synthetic,real_reference,,synthetic,1.0,42,baseline,4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0
+SOR,Sorsogon,province,BICOL,2100.0,synthetic,real_reference,,synthetic,1.0,42,baseline,4187fcf33776f4f4daba5522fd81c1537ddffbb3c5d441e9deb339d2fb86b9b0

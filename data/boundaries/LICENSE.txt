@@ -1,0 +1,17 @@
+Candidate boundary data: geoBoundaries gbOpen Philippines ADM2, PHL-ADM2-2640588.
+Acquired unchanged from pinned commit 41af8f1e141eb6826ab9877e306df6f848b9ff0b.
+
+The boundary-specific metadata identifies Creative Commons Attribution 3.0 IGO
+(CC BY 3.0 IGO). This notice does not relicense any material.
+
+License URI: https://creativecommons.org/licenses/by/3.0/igo/
+Legal code: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+Upstream catalog: https://data.humdata.org/dataset/cod-ab-phl
+Upstream license guidance: https://docs.humdata.org/about/data-licenses
+
+Sections 3 and 4 permit reproduction, redistribution, public display and
+adaptation subject to the terms. Include the license or its URI, preserve
+supplied notices, credit the source, and identify changes. Do not imply
+endorsement or impose additional legal or technological restrictions.
+Retain this license URI, source attribution and any supplied notices when
+redistributing or displaying the asset. See ATTRIBUTION.md.

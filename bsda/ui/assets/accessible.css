@@ -1,0 +1,36 @@
+/* Scoped to application markup and documented keyed container classes. */
+.bsda-kicker {
+    margin: 0;
+    font: 650 .74rem/1.45 system-ui, sans-serif;
+    letter-spacing: .13em;
+    color: inherit;
+}
+.st-key-bsda-heading { border-bottom: 1px solid color-mix(in srgb, currentColor 17%, transparent); padding: .3rem 0 1rem; }
+.st-key-bsda-heading h1 { letter-spacing: -.035em; }
+.st-key-bsda-disclosure { border-inline-start: .2rem solid #0F766E; padding: .35rem .65rem; }
+.st-key-bsda-disclosure p { margin: 0; }
+.st-key-bsda-metrics { font-variant-numeric: tabular-nums; }
+:focus-visible {
+    outline: 3px solid currentColor !important;
+    outline-offset: 2px !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+.bsda-table-wrap { max-width: 100%; overflow-x: auto; border: 1px solid color-mix(in srgb, currentColor 17%, transparent); border-radius: .5rem; }
+.bsda-table-wrap:focus-visible { outline-offset: -3px !important; }
+.bsda-table { width: 100%; border-collapse: collapse; text-align: left; }
+.bsda-table th, .bsda-table td { border-bottom: 1px solid color-mix(in srgb, currentColor 17%, transparent); padding: .55rem .7rem; }
+.bsda-table thead { background: color-mix(in srgb, currentColor 7%, transparent); }
+.bsda-table tbody tr:nth-child(even) { background: color-mix(in srgb, currentColor 3%, transparent); }
+.bsda-table tbody tr:last-child > * { border-bottom: 0; }
+.bsda-table caption { text-align: left; font-weight: 650; padding: .65rem .7rem; }
+.bsda-table .bsda-number { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 480px) {
+    .st-key-bsda-heading h1 { font-size: clamp(1.85rem, 8vw, 2.5rem); overflow-wrap: anywhere; }
+    .bsda-table th, .bsda-table td { padding: .4rem .55rem; }
+}

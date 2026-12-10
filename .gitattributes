@@ -1,0 +1,6 @@
+# These approved artifact bytes are verified by hash at runtime.
+/data/baseline/** -text
+/data/storage/** -text
+/data/boundaries/** -text
+/reports/gate-f/SCORES.json -text
+* -text

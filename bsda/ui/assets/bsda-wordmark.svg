@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="40" viewBox="0 0 142 40" role="img" aria-label="BSDA">
+  <rect x="0.5" y="0.5" width="141" height="39" rx="7" fill="#141417" stroke="#62626B"/>
+  <path d="M20 9 31 20 20 31 9 20Z M15 20h10m-5-5v10" fill="none" stroke="#5EEAD4" stroke-width="1.6"/>
+  <path d="M40 10v20" stroke="#62626B"/>
+  <text x="50" y="27" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="21" font-weight="700" letter-spacing="3">BSDA</text>
+</svg>

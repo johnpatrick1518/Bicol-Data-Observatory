@@ -1,0 +1,39 @@
+[server]
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+font = "sans serif"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.5rem"
+buttonRadius = "0.375rem"
+headingFontSizes = ["2.5rem", "1.65rem", "1.2rem"]
+
+[theme.dark]
+primaryColor = "#5EEAD4"
+backgroundColor = "#09090B"
+secondaryBackgroundColor = "#141417"
+borderColor = "#29292E"
+textColor = "#F5F5F5"
+linkColor = "#5EEAD4"
+
+[theme.dark.sidebar]
+backgroundColor = "#101013"
+secondaryBackgroundColor = "#1A1A1E"
+
+[theme.light]
+primaryColor = "#0F766E"
+backgroundColor = "#FAFAFA"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#DDDDDD"
+textColor = "#141417"
+linkColor = "#0F766E"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F4F5"
